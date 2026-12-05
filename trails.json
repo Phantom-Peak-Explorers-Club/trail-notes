@@ -2590,7 +2590,7 @@
     "season": "Winter",
     "seasonTitle": "Wintermas",
     "number": 11,
-    "title": "There Was No Boat Ride",
+    "title": "There Was Never a Boatride",
     "summary": "Hogwood is being gaslit - by Littlefield! Hogwood has been reminiscing about a boat ride (!) and Littlefield doesn't remember it. They give you a self obliteration form to take to Perigate who sends you…",
     "mainCharacter": "Hogwood",
     "otherCharacters": [
@@ -2602,7 +2602,10 @@
     "themes": [],
     "searchText": "Hogwood is being gaslit - by Littlefield! Hogwood has been reminiscing about a boat ride (!) and Littlefield doesn't remember it. They give you a self obliteration form to take to Perigate who sends you to Rexford who also believes in the boat ride. You find talk of the \"Great Undoing\" and a test - it appears Dr Winter erased the boat ride successfully!",
     "pdf": "pdfs/2024/2024 Wintermas Write Up.pdf",
-    "image": "assets/there-never-was-a-boatride.png"
+    "image": "assets/trail-cards/2024-winter-11.png",
+    "aliases": [
+      "There Was No Boat Ride"
+    ]
   },
   {
     "id": "2025-spring-1",
