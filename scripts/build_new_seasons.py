@@ -144,6 +144,7 @@ def make_pdf(season, entries):
 def main():
     index_path = ROOT / "trails.json"
     existing = json.loads(index_path.read_text(encoding="utf-8"))
+    existing_by_id = {item["id"]: item for item in existing}
     prefixes = tuple(f"{season['id']}-" for season in SEASONS)
     original = [item for item in existing if not item["id"].startswith(prefixes)]
     added = []
@@ -151,11 +152,13 @@ def main():
         entries = parse_source(season["source"])
         destination = make_pdf(season, entries)
         for entry in entries:
+            trail_id = f"{season['id']}-{entry['number']}"
+            previous = existing_by_id.get(trail_id, {})
             summary = entry["recap"][:205].rsplit(" ", 1)[0].rstrip(" ,;:-")
             if len(entry["recap"]) > 205:
                 summary += "…"
             added.append({
-                "id": f"{season['id']}-{entry['number']}",
+                "id": trail_id,
                 "year": season["year"],
                 "season": season["season"],
                 "seasonTitle": season["title"],
@@ -167,8 +170,9 @@ def main():
                 "themes": entry["themes"],
                 "searchText": entry["recap"],
                 "pdf": season["pdf"],
-                "image": None,
+                "image": previous.get("image"),
                 "secret": entry["secret"],
+                **({"aliases": previous["aliases"]} if "aliases" in previous else {}),
             })
         print(f"{season['title']} {season['year']}: {len(entries)} trails, {destination}")
     index_path.write_text(json.dumps(original + added, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

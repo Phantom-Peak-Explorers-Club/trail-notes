@@ -411,7 +411,7 @@
     "season": "Autumn",
     "seasonTitle": "Hallowed Peak",
     "number": 7,
-    "title": "Squatters Rights",
+    "title": "Squatters Frights",
     "summary": "We used salt to get rid of the haunted doll possessed by an imp which haunted Phantom Peak (caused by Sparks and The Resistance) - it was causing health and safety issues with expansion in the old town.",
     "mainCharacter": "Sparks",
     "otherCharacters": [],
@@ -421,7 +421,10 @@
     ],
     "searchText": "We used salt to get rid of the haunted doll possessed by an imp which haunted Phantom Peak (caused by Sparks and The Resistance) - it was causing health and safety issues with expansion in the old town.",
     "pdf": "pdfs/2022/Hallowed Peak 22 Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2022-autumn-7.png",
+    "aliases": [
+      "Squatters Rights"
+    ]
   },
   {
     "id": "2022-autumn-8",
@@ -465,7 +468,7 @@
     "season": "Autumn",
     "seasonTitle": "Hallowed Peak",
     "number": 10,
-    "title": "Perigiest",
+    "title": "Perigeist",
     "summary": "Despite believing they were pranked by The Resistance, it turns out a ghost called Sam was trying to get Perigate’s attention for a date!",
     "mainCharacter": "Perigate",
     "otherCharacters": [],
@@ -475,7 +478,10 @@
     ],
     "searchText": "Despite believing they were pranked by The Resistance, it turns out a ghost called Sam was trying to get Perigate’s attention for a date!",
     "pdf": "pdfs/2022/Hallowed Peak 22 Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2022-autumn-10.png",
+    "aliases": [
+      "Perigiest"
+    ]
   },
   {
     "id": "2022-autumn-11",
@@ -742,7 +748,7 @@
     "season": "Winter",
     "seasonTitle": "Wintermas",
     "number": 11,
-    "title": "Winter At Hogwood",
+    "title": "Winter at Hogwood's",
     "summary": "Hogwood’s latest film has been banned and is being turned into a weapon by JONACO.",
     "mainCharacter": "Hogwood",
     "otherCharacters": [
@@ -753,7 +759,10 @@
     ],
     "searchText": "Hogwood’s latest film has been banned and is being turned into a weapon by JONACO.",
     "pdf": "pdfs/2022/Wintermas Phantom Peak 22 Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2022-winter-11.png",
+    "aliases": [
+      "Winter At Hogwood"
+    ]
   },
   {
     "id": "2022-winter-12",
@@ -795,7 +804,7 @@
     "season": "Spring",
     "seasonTitle": "Platypus Parade",
     "number": 1,
-    "title": "H&S Gone Mad",
+    "title": "Health and Safety Gone Mad",
     "summary": "Pax recruits you as a spy to find out who is behind the popping of balloons around Phantom Peak. Turns out the resistance is behind the poppings and you become a resistance member to find out what's going…",
     "mainCharacter": "Pax",
     "otherCharacters": [
@@ -807,7 +816,10 @@
     ],
     "searchText": "Pax recruits you as a spy to find out who is behind the popping of balloons around Phantom Peak. Turns out the resistance is behind the poppings and you become a resistance member to find out what's going on. In the end you discover Leadbelly’s typewriter is haunted - and is manifesting their mysteries into real life.",
     "pdf": "pdfs/2023/Platypus Parade Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2023-spring-1.png",
+    "aliases": [
+      "H&S Gone Mad"
+    ]
   },
   {
     "id": "2023-spring-2",
@@ -1035,7 +1047,7 @@
     "season": "Summer",
     "seasonTitle": "Summer's Peak",
     "number": 3,
-    "title": "Ei8Ht",
+    "title": "Ei8ght",
     "summary": "Someone has lost their rank 8 badge! You check it out at the lost and found and get pointed towards Rexford. It’s not theirs so you decide to try becoming a rank 8 yourself to see if that helps. In the…",
     "mainCharacter": "Rexford",
     "otherCharacters": [
@@ -1046,7 +1058,10 @@
     ],
     "searchText": "Someone has lost their rank 8 badge! You check it out at the lost and found and get pointed towards Rexford. It’s not theirs so you decide to try becoming a rank 8 yourself to see if that helps. In the process, you learn that the badge is holding a ghost that needs to be destroyed by dipping the badge in ink! Datchery gladly obliges.",
     "pdf": "pdfs/2023/Summer's Peak Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2023-summer-3.png",
+    "aliases": [
+      "Ei8Ht"
+    ]
   },
   {
     "id": "2023-summer-4",
@@ -1426,7 +1441,7 @@
     "season": "Winter",
     "seasonTitle": "Christmas at the Peak",
     "number": 1,
-    "title": "A Winter Wonderland",
+    "title": "A Winter Wonderlab",
     "summary": "You join Dr Winter’s scheme to protect the town against Father Platmas and investigate stolen purple diamant. The clues lead to Spectre, who admits borrowing it without permission. White diamant appears…",
     "mainCharacter": "Dr Winter",
     "otherCharacters": [
@@ -1437,7 +1452,10 @@
     ],
     "searchText": "You join Dr Winter’s scheme to protect the town against Father Platmas and investigate stolen purple diamant. The clues lead to Spectre, who admits borrowing it without permission. White diamant appears to be the way to stop Father Platmas, so you find a sample and take it to Winter. You then discover Winter is using the crisis to fund a massive new lab rather than solve the problem. Winter destroys the white diamant sample.",
     "pdf": "pdfs/2023/2023 Christmas At The Peak Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2023-winter-1.png",
+    "aliases": [
+      "A Winter Wonderland"
+    ]
   },
   {
     "id": "2023-winter-2",
@@ -1525,7 +1543,7 @@
     "season": "Winter",
     "seasonTitle": "Christmas at the Peak",
     "number": 6,
-    "title": "The Platman Clause",
+    "title": "The Platmas Clause",
     "summary": "Datchery envies Father Platmas’s business model and is experiencing strange cravings. RoboDoc tells you about another Santa who died from an explosive bowel disorder. Datchery is turning into Platmas and…",
     "mainCharacter": "Datchery",
     "otherCharacters": [
@@ -1537,7 +1555,10 @@
     ],
     "searchText": "Datchery envies Father Platmas’s business model and is experiencing strange cravings. RoboDoc tells you about another Santa who died from an explosive bowel disorder. Datchery is turning into Platmas and could face the same fate. You advise destroying the wish receipt to stop the transformation.",
     "pdf": "pdfs/2023/2023 Christmas At The Peak Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2023-winter-6.png",
+    "aliases": [
+      "The Platman Clause"
+    ]
   },
   {
     "id": "2023-winter-7",
@@ -1787,7 +1808,7 @@
     "season": "Spring",
     "seasonTitle": "Festival of Innovation",
     "number": 5,
-    "title": "The Phantom Of The Picture House",
+    "title": "Phantom of the Picture House",
     "summary": "Hogwood has fallen for a masked person. You find their Jumble profile and try to get a ticket to the Masked Lovers Ball. Alvin Sheldrake, actually wants Hogwood’s help finishing a film, whose script is…",
     "mainCharacter": "Hogwood",
     "otherCharacters": [],
@@ -1796,7 +1817,10 @@
     ],
     "searchText": "Hogwood has fallen for a masked person. You find their Jumble profile and try to get a ticket to the Masked Lovers Ball. Alvin Sheldrake, actually wants Hogwood’s help finishing a film, whose script is hidden under the floorboards. You help Hogwood complete the film.",
     "pdf": "pdfs/2024/2024 Spring At The Peak Write Up.pdf",
-    "image": null
+    "image": "assets/trail-cards/2024-spring-5.png",
+    "aliases": [
+      "The Phantom Of The Picture House"
+    ]
   },
   {
     "id": "2024-spring-6",
@@ -3592,7 +3616,7 @@
     "season": "Winter",
     "seasonTitle": "Wintermas",
     "number": 9,
-    "title": "The Man With The Bowler Hat",
+    "title": "The Man in the Bowler Hat",
     "summary": "Someone in a bowler hat is stealing the control devices from Dr Winter’s new Telebears. An obituary and a play by Hogwood identify Dr Horus, a JONACO scientist lost in a teleportation experiment. Horus…",
     "mainCharacter": "Dr Winter",
     "otherCharacters": [
@@ -3607,8 +3631,11 @@
     ],
     "searchText": "Someone in a bowler hat is stealing the control devices from Dr Winter’s new Telebears. An obituary and a play by Hogwood identify Dr Horus, a JONACO scientist lost in a teleportation experiment. Horus contacts you through the Miramaze and asks for help returning to reality. You track down a Diamant Control Device and take it to Winter so they can save the missing doctor.",
     "pdf": "pdfs/2025/Wintermas 2025 Write Up.pdf",
-    "image": null,
-    "secret": false
+    "image": "assets/trail-cards/2025-winter-9.png",
+    "secret": false,
+    "aliases": [
+      "The Man With The Bowler Hat"
+    ]
   },
   {
     "id": "2025-winter-10",

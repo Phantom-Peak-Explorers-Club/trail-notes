@@ -58,7 +58,7 @@ Themes: Mayoral politics, Popularity, The Great Undoing
 
 After the Lunar Festival, Pocket fears Jonas will have them Undone unless their approval rating rises above seventy percent. You deliver a fruit basket to Datchery, seek an end to the platypus strike and design a new attraction with Rexford. The deeper problem is that Pocket is undoing themself. A Jonas story suggests their escape lies in arresting Furbish. With Giffard’s help you bring Furbish back from Mr Feast’s space dating show, guide the rocket to Pocket’s office and let the mayor make the arrest.
 
-## 9. The Man With The Bowler Hat
+## 9. The Man in the Bowler Hat
 Main character: Dr Winter
 Other characters: Dr Horus, Hogwood, Littlefield
 Themes: Teleportation, Toys, Lost scientist
