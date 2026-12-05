@@ -10,12 +10,15 @@ A public archive of Phantom Peak Canada Water trail write-ups, organised by year
 - `trails.json`: searchable individual trail index
 - `pdfs/`: season write-ups from 2022 through The Great Undoing (2026)
 - `content/`: new write-ups drafted from supplied notes for Seasons 14–16
-- `scripts/build_new_seasons.py`: regenerates the three new PDFs and their trail entries
+- `scripts/build_trail_reports.py`: builds the three-page illustrated PDFs from the trail index
+- `scripts/build_new_seasons.py`: refreshes the late-season entries from `content/` and rebuilds their PDFs
 - `assets/`: supplied venue photos, the PPEC favicon, illustrated trail cards, and 17 season covers in `season-art/`
 
-The 2025 Hallowed Peak and Wintermas write-ups and the 2026 Great Undoing write-up were drafted from notes supplied for the archive. Earlier season PDFs are the supplied source files.
+The season downloads use the trail index and artwork to produce one cover and two illustrated recap pages. The earlier supplied PDFs remain in the repository history. The 2025 Hallowed Peak and Wintermas write-ups and the 2026 Great Undoing write-up were drafted from notes supplied for the archive.
 
-The indexed recap for **The Dramatic Question** (Summer 2023) corrects the diamant mapping to **blue = time, red = space, purple = both**. The supplied season PDF is retained as the original source file.
+The recap for **The Dramatic Question** (Summer 2023) corrects the diamant mapping to **blue = time, red = space, purple = both**.
+
+With Pillow and ReportLab installed, run `python scripts/build_trail_reports.py --website` to rebuild the existing download paths. Use `--output <folder>` in place of `--website` to save named copies by year.
 
 The site is static and runs on GitHub Pages at https://ppec.club/trail-notes/. For local browsing, serve the repository over HTTP so the page can load `trails.json`.
 
