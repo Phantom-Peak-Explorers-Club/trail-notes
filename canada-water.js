@@ -96,7 +96,9 @@ function seasonArtwork(season, headingTag = 'h4') {
 
 function pdfActions(season) {
   const actions = element('div', 'season-pdf-actions');
-  const url = new URL(season.pdf, document.baseURI).href;
+  const pdf = new URL(season.pdf, document.baseURI);
+  pdf.searchParams.set('v', '2');
+  const url = pdf.href;
   const open = link('Open season PDF ↗', url);
   open.target = '_blank';
   open.rel = 'noopener';
@@ -395,7 +397,7 @@ function render() {
 
 async function initialise() {
   try {
-    const response = await fetch('trails.json?v=8');
+    const response = await fetch('trails.json?v=9');
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     trails = await response.json();
     addOptions(filters.main, trails.map(trail => trail.mainCharacter));

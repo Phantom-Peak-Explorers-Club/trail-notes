@@ -550,7 +550,8 @@
     "themes": [],
     "searchText": "We have been noticed…Jonas is aware of us now...",
     "pdf": "pdfs/2022/Hallowed Peak 22 Write Up.pdf",
-    "image": "assets/trail-cards/2022-autumn-14.png"
+    "image": "assets/trail-cards/2022-autumn-14.png",
+    "secret": true
   },
   {
     "id": "2022-winter-1",
@@ -796,7 +797,8 @@
     ],
     "searchText": "Nethersole, the only one on the good list, shows you that a nice letter to Father Platmas is good for a place on the Nice List.",
     "pdf": "pdfs/2022/Wintermas Phantom Peak 22 Write Up.pdf",
-    "image": "assets/trail-cards/2022-winter-13.png"
+    "image": "assets/trail-cards/2022-winter-13.png",
+    "secret": true
   },
   {
     "id": "2023-spring-1",
@@ -999,7 +1001,8 @@
     "themes": [],
     "searchText": "You watch a videomatic of a conversation between Dr. Winter and Jonas – Something is under Phantom Peak and its power source appears to be their target. You told Winter what you know…",
     "pdf": "pdfs/2023/Platypus Parade Write Up.pdf",
-    "image": "assets/trail-cards/2023-spring-11.png"
+    "image": "assets/trail-cards/2023-spring-11.png",
+    "secret": true
   },
   {
     "id": "2023-summer-1",
@@ -1221,7 +1224,8 @@
     ],
     "searchText": "Pius is worried about the Infernal Echidna and gives you a Videomatic code. You watch a video telling you there is a problem with the Jonahedron and to stop the potential damage, Rexford (AKA Platman) MUST STEAL THE COSMIC PLATYPUS EGG! (Which Rexford does at the end of the day, saving the town again!).",
     "pdf": "pdfs/2023/Summer's Peak Write Up.pdf",
-    "image": "assets/trail-cards/2023-summer-11.png"
+    "image": "assets/trail-cards/2023-summer-11.png",
+    "secret": true
   },
   {
     "id": "2023-autumn-1",
@@ -1433,7 +1437,8 @@
     ],
     "searchText": "You see a message from Furbish…the election is a sham (clearly!) and he will only resurface when he is ready! You also discover that JONACO has sent Spectre a piece of diamant under the name of Miraco (CLEVER!) which seems to hold a particularly twisted soul…",
     "pdf": "pdfs/2023/2023 Hallowed Peak Write Up.pdf",
-    "image": "assets/trail-cards/2023-autumn-11.png"
+    "image": "assets/trail-cards/2023-autumn-11.png",
+    "secret": true
   },
   {
     "id": "2023-winter-1",
@@ -1649,7 +1654,8 @@
     "themes": [],
     "searchText": "You intercept a Videomatic from Furbish to Deputy P, Perigate, saying that the terms are agreed and a reply is expected. Perigate is working for Terence and wants out. Terence appeals to Furbish and threatens Phantom Peak with a special parcel. You try to intercept it, but Littlefield has already sent it on.",
     "pdf": "pdfs/2023/2023 Christmas At The Peak Write Up.pdf",
-    "image": "assets/trail-cards/2023-winter-11.png"
+    "image": "assets/trail-cards/2023-winter-11.png",
+    "secret": true
   },
   {
     "id": "2023-special-1",
@@ -2150,7 +2156,8 @@
     ],
     "searchText": "Sparks leads you to a Videomatic from Dr Jorum, who has crash-landed on the moon. Jorum fears that something is following them. Rexford recognises the situation from an Adventures of Platman episode, so you ask Platman for help. This leads to Operation Moonshot, a plan that may realign the universe. Pocket knows it involves two halves of something, one below and one above, and gives you a card to keep quiet.",
     "pdf": "pdfs/2024/2024 Summer At The Peak Write Up.pdf",
-    "image": "assets/trail-cards/2024-summer-11.png"
+    "image": "assets/trail-cards/2024-summer-11.png",
+    "secret": true
   },
   {
     "id": "2024-autumn-1",
@@ -2371,7 +2378,8 @@
     "themes": [],
     "searchText": "People are collecting up gifts from the heavens so you talk to Pius about collecting meteors - a meteor speaks to Pius and gives a videomatic code. You watch and learn \"the axiomatic rift is ready\" and the JONACO mark 3 rocket is ready to go with captain Perigate to begin \"the great undoing\" - but it appears this videomatic is 2 years into the future - since the Mark 1 hasn't launched yet! You ask Perigate and they mention the Quantum Mailbox whispers to them so you speak to Littlefield and find a strange letter thanking Winter for their assistance with the Mk 3. When you show Winter the letter they mention they have a meeting about the contents...tomorrow. They thought it was an impossible task but this proves that it’s doable and they offer a gift for your silence.",
     "pdf": "pdfs/2024/2024 Hallowed Peak Write Up.pdf",
-    "image": "assets/trail-cards/2024-autumn-11.png"
+    "image": "assets/trail-cards/2024-autumn-11.png",
+    "secret": true
   },
   {
     "id": "2024-winter-1",
@@ -2605,7 +2613,8 @@
     "image": "assets/trail-cards/2024-winter-11.png",
     "aliases": [
       "There Was No Boat Ride"
-    ]
+    ],
+    "secret": true
   },
   {
     "id": "2025-spring-1",
@@ -2840,7 +2849,8 @@
     "image": "assets/trail-cards/2025-spring-11.png",
     "aliases": [
       "Fiesta of Friendship"
-    ]
+    ],
+    "secret": true
   },
   {
     "id": "2025-summer-1",
@@ -3099,7 +3109,8 @@
     "themes": [],
     "searchText": "Furbish has returned as a puppet and suspects that Phantom Peak’s history is being altered. You ask Pius about a brother they cannot clearly remember, then investigate a missing person called Mr Kim. Lovehart has forgotten Kim too. The Resistance removed Kim, and JONACO now plans to undo people as well as events. A target list includes Nethersole and Lady Oinkerton. Stickler has been ordered to wipe the memories of anyone who remembers the changes. You receive a card in return for your silence.",
     "pdf": "pdfs/2025/2025 Summer - Burning Blimp Write Up.pdf",
-    "image": "assets/trail-cards/2025-summer-12.png"
+    "image": "assets/trail-cards/2025-summer-12.png",
+    "secret": true
   },
   {
     "id": "2025-autumn-1",

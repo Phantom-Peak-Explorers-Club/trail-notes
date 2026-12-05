@@ -84,6 +84,16 @@ def rule(pdf, x1, y1, x2, y2, colour=LINE, width=0.55):
     pdf.line(x1, y1, x2, y2)
 
 
+def secret_badge(pdf, x, y, fill, ink, align='left'):
+    text, size, spacing, pad = 'SECRET TRAIL', 8, 0.65, 6
+    width = pdfmetrics.stringWidth(text, 'Label', size) + spacing * (len(text) - 1) + 2 * pad
+    if align == 'right':
+        x -= width
+    pdf.setFillColor(fill)
+    pdf.roundRect(x, y - 3, width, 12.5, 2.5, fill=1, stroke=0)
+    label(pdf, text, x + pad, y, ink, size=size, spacing=spacing)
+
+
 def background(pdf, colour):
     pdf.setFillColor(colour)
     pdf.rect(0, 0, W, H, fill=1, stroke=0)
@@ -143,6 +153,8 @@ def draw_cover(pdf, season_id, entries):
         pdf.setFont('Body', fitted_size(entry['title'], 'Body', 12.5, col_width - 44))
         pdf.setFillColor(ink)
         pdf.drawString(col_x + 24, row_y, entry['title'])
+        if entry.get('secret'):
+            secret_badge(pdf, col_x + 24, row_y - 16, accent, fill)
     pdf.showPage()
 
 
@@ -265,7 +277,7 @@ def draw_entry(pdf, entry, cell, card_w, size, leading, flow):
     note_y = top - (8 if title_top == 12 else 11)
     label(pdf, note.upper(), x, note_y, RUST, size=8.2, spacing=0.78)
     if entry.get('secret'):
-        label(pdf, 'SECRET TRAIL', x + width, note_y, RUST, size=7.4, spacing=0.85, align='right')
+        secret_badge(pdf, x + width, note_y, RUST, PAPER, align='right')
     title.drawOn(pdf, x, top - title_top - title_h)
     body_top = top - body_gap - title_h
     card_path = entry['image'] or 'assets/trail-card-pending.png'
